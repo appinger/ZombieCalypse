@@ -1,0 +1,32 @@
+# Godot's local import cache, export credentials and build output
+.godot/
+.import/
+.godot_editor/
+.godot-export-credentials
+export_credentials.cfg
+/build/
+/exports/
+*.pck
+*.exe
+
+# Local engine, profiles, saves and diagnostics
+/.tools/
+/.env
+/.env.*
+*.save
+*.save.*
+*.log
+*.tmp
+*.jsonl
+/diagnostics/
+/test-results/
+/previews/
+
+# Editor, operating system and Python caches
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
