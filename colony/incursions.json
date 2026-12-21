@@ -1,0 +1,9 @@
+{
+  "risk_percent": [20, 33, 45],
+  "interval_ticks": 1000,
+  "approach_mm": 21,
+  "worker_hp": 16,
+  "rest_ticks": 720,
+  "site_hp": 24,
+  "repair_ticks": 1800
+}

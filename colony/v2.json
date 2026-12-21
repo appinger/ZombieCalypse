@@ -1,0 +1,358 @@
+{
+  "map": {
+    "min_x": -13,
+    "max_x": 28,
+    "min_z": -22,
+    "max_z": 22,
+    "clearance": 2,
+    "border": 1,
+    "source_radius": 1,
+    "tent": [
+      0,
+      0
+    ]
+  },
+  "opening": {
+    "wood": 0,
+    "food": 12,
+    "people": 8,
+    "capacity": 40,
+    "beds": 8
+  },
+  "balance": {
+    "meal_ticks": 800,
+    "ration": 1,
+    "hungry_rate": 55,
+    "target_meals": 2,
+    "walk_mm": 91,
+    "loaded_mm": 77,
+    "zombie_mm": 16,
+    "retry_ticks": 16,
+    "wood": {
+      "work_ticks": 74,
+      "amount": 3
+    },
+    "food": {
+      "work_ticks": 65,
+      "amount": 3
+    },
+    "garden_pick_ticks": 24,
+    "wood_stock": 45,
+    "food_stock": 24,
+    "wood_regrow_ticks": 148,
+    "food_regrow_ticks": 140,
+    "garden_grow_ticks": 88,
+    "garden_limit": 12,
+    "garden_yield": 2,
+    "depot_capacity": 35,
+    "lumber_bonus": 1,
+    "extra_beds": 2,
+    "zombie_rest_ticks": 44,
+    "crew_limit": 2,
+    "batch_ticks": 180,
+    "batch_size": 6,
+    "batch_cost": 2,
+    "watch_range": 14,
+    "guard_range": 8,
+    "quiver": 10,
+    "initial_arrows": 6,
+    "shot_delay": 32,
+    "enemy_hp": 3,
+    "guard_speed": 121,
+    "tent_beds": 2,
+    "tent_storage": 15,
+    "arrow_capacity": 12,
+    "guard_health": 100,
+    "harm_range": 3,
+    "harm_period": 28,
+    "harm": 12,
+    "recovery_period": 45,
+    "recovery": 6,
+    "safe_time": 100,
+    "respawn": 1800,
+    "experience": 10,
+    "kill_experience": 20,
+    "rank_step": 30,
+    "range_bonus": 3,
+    "delay_bonus": 10,
+    "armor": 5,
+    "sprint": 42,
+    "bolt_power": 2,
+    "bolt_cost": 3,
+    "bolt_ticks": 240,
+    "bolt_size": 4,
+    "gear_rank": 3,
+    "revive": 360
+  },
+  "catalog": {
+    "tent": {
+      "name": "Lagerzelt",
+      "desc": "Erstes Zuhause und gemeinsamer Vorrat der Siedlung.",
+      "w": 6,
+      "d": 6,
+      "wood": 0,
+      "food": 0,
+      "ticks": 0,
+      "limit": 1,
+      "upgrade": 14,
+      "duration": 1080,
+      "benefit": "2 Betten und 15 Lagerplätze"
+    },
+    "garden": {
+      "name": "Gemüsegarten",
+      "desc": "Liefert regelmäßig Gemüse zum Abholen.",
+      "w": 6,
+      "d": 5,
+      "wood": 8,
+      "food": 1,
+      "ticks": 840,
+      "limit": 0,
+      "upgrade": 10,
+      "duration": 940,
+      "benefit": "Doppelte Erntekapazität"
+    },
+    "lumber": {
+      "name": "Holzfällerlager",
+      "desc": "Jede Holzlieferung bringt ein Holz mehr.",
+      "w": 6,
+      "d": 5,
+      "wood": 10,
+      "food": 0,
+      "ticks": 940,
+      "limit": 1,
+      "upgrade": 14,
+      "duration": 1040,
+      "benefit": "Ein Holz mehr je Lieferung"
+    },
+    "cabin": {
+      "name": "Wohnhütte",
+      "desc": "Zwei Betten und Platz für Nele als siebte Bewohnerin.",
+      "w": 6,
+      "d": 6,
+      "wood": 12,
+      "food": 0,
+      "ticks": 1080,
+      "limit": 1,
+      "upgrade": 16,
+      "duration": 1280,
+      "benefit": "2 Betten und Theo"
+    },
+    "depot": {
+      "name": "Lager",
+      "desc": "Neuer Abladeort und 35 Plätze mehr je Ware.",
+      "w": 5,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "ticks": 1000,
+      "limit": 0,
+      "upgrade": 16,
+      "duration": 1200,
+      "benefit": "35 weitere Plätze je Ware"
+    },
+    "smith": {
+      "name": "Waffenschmied",
+      "desc": "Fertigt Pfeile aus Holz und beliefert Hochsitze.",
+      "w": 6,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "limit": 0,
+      "ticks": 1140,
+      "upgrade": 16,
+      "duration": 1260,
+      "benefit": "Munitionsmacher und Bolzen"
+    },
+    "tower": {
+      "name": "Hochsitz",
+      "desc": "Braucht Wache und Pfeile. Schützt den Waldrand.",
+      "w": 6,
+      "d": 5,
+      "wood": 12,
+      "food": 0,
+      "limit": 0,
+      "ticks": 1020,
+      "upgrade": 14,
+      "duration": 1180,
+      "benefit": "Doppelter Pfeilvorrat"
+    }
+  },
+  "people": [
+    {
+      "name": "Jonas",
+      "trait": "Naturverbunden",
+      "bio": "Kennt die alten Waldpfade. Sammelt Holz 25 % schneller.",
+      "job": "wood",
+      "specialty": "wood",
+      "work_rate": 125,
+      "start": [
+        -3,
+        4
+      ]
+    },
+    {
+      "name": "Mara",
+      "trait": "Aufmerksam",
+      "bio": "Erkennt essbare Beeren sofort. Erntet 30 % schneller.",
+      "job": "food",
+      "specialty": "food",
+      "work_rate": 130,
+      "start": [
+        -2,
+        5
+      ]
+    },
+    {
+      "name": "Deniz",
+      "trait": "Tüftler",
+      "bio": "Baut 40 % schneller. Hilft zwischen Aufträgen im Wald.",
+      "job": "build",
+      "specialty": "build",
+      "work_rate": 140,
+      "start": [
+        -1,
+        4
+      ]
+    },
+    {
+      "name": "Ben",
+      "trait": "Ausdauernd",
+      "bio": "War Kurier. Geht mit einer Ladung 25 % schneller.",
+      "job": "auto",
+      "specialty": "auto",
+      "loaded_rate": 125,
+      "start": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "Leni",
+      "trait": "Geduldig",
+      "bio": "Zieht Gemüse groß. Trägt eine Portion mehr pro Ernte.",
+      "job": "food",
+      "specialty": "food",
+      "extra": 1,
+      "start": [
+        2,
+        5
+      ]
+    },
+    {
+      "name": "Oskar",
+      "trait": "Kraftvoll",
+      "bio": "Packt kräftig an. Trägt ein Holz mehr pro Lieferung.",
+      "job": "wood",
+      "specialty": "wood",
+      "extra": 1,
+      "start": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Silas",
+      "trait": "Ruhig",
+      "bio": "Bleibt auf seinem Posten und hält nahe Infizierte auf.",
+      "start": [
+        -4,
+        3
+      ],
+      "job": "guard",
+      "specialty": "guard"
+    },
+    {
+      "name": "Juna",
+      "trait": "Wachsam",
+      "bio": "Patrouilliert am Waldrand. Du bestimmst ihr Ziel.",
+      "start": [
+        4,
+        3
+      ],
+      "job": "guard",
+      "specialty": "guard"
+    },
+    {
+      "name": "Nele",
+      "trait": "Vielseitig",
+      "bio": "Zieht in die erste Hütte ein. Arbeitet 15 % schneller.",
+      "job": "auto",
+      "specialty": "auto",
+      "work_rate": 115
+    },
+    {
+      "name": "Theo",
+      "trait": "Geschickt",
+      "bio": "Zieht nach dem Hüttenausbau ein. Baut 20 % schneller.",
+      "job": "build",
+      "specialty": "build",
+      "work_rate": 120
+    }
+  ],
+  "sources": [
+    {
+      "kind": "wood",
+      "point": [
+        -9,
+        -9
+      ]
+    },
+    {
+      "kind": "wood",
+      "point": [
+        13,
+        -15
+      ]
+    },
+    {
+      "kind": "wood",
+      "point": [
+        19,
+        12
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        -8,
+        7
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        9,
+        14
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        18,
+        -6
+      ]
+    }
+  ],
+  "forest_paths": [
+    [
+      [
+        30,
+        -11
+      ],
+      [
+        30,
+        -8
+      ]
+    ],
+    [
+      [
+        8,
+        -24
+      ],
+      [
+        11,
+        -24
+      ]
+    ]
+  ]
+}

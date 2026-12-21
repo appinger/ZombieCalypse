@@ -1,0 +1,33 @@
+{
+  "guard_speed": 136,
+  "sprint": 35,
+  "search_ticks": 154,
+  "rummage_mm": 11500,
+  "workshop_mm": 9800,
+  "types": {
+    "walker": {
+      "sight_mm": 5500,
+      "warn_ticks": 12,
+      "sprint_ticks": 23,
+      "recover_ticks": 64,
+      "sprint_mm": 82,
+      "recover_mm": 31
+    },
+    "runner": {
+      "sight_mm": 7000,
+      "warn_ticks": 10,
+      "sprint_ticks": 27,
+      "recover_ticks": 83,
+      "sprint_mm": 185,
+      "recover_mm": 44
+    },
+    "brute": {
+      "sight_mm": 5000,
+      "warn_ticks": 21,
+      "sprint_ticks": 17,
+      "recover_ticks": 97,
+      "sprint_mm": 118,
+      "recover_mm": 21
+    }
+  }
+}

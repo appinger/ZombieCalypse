@@ -1,0 +1,10 @@
+{
+  "fence": { "name": "Holzzaun", "wood": 1, "hp": 22 },
+  "palisade": { "name": "Palisade", "wood": 3, "hp": 70 },
+  "gate": { "name": "Tor", "wood": 6, "hp": 56 },
+  "repair_wood": 1,
+  "repair_period": 160,
+  "gate_ticks": 10,
+  "hold_ticks": 23,
+  "sensor_mm": 1900
+}

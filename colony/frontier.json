@@ -1,0 +1,35 @@
+{
+  "opening": {"wood": 20, "food": 24},
+  "aid": {"wood": 12, "food": 12, "morning_wood": 6, "morning_food": 8, "last_day": 6},
+  "balance": {"arrow_capacity": 50, "initial_arrows": 10, "garden_yield": 4},
+  "catalog": {
+    "tent": {
+      "wood": 9, "ticks": 720,
+      "desc": "Zwei Schlafplätze und 15 Lagerplätze. Das erste Zelt bleibt die Zentrale.",
+      "benefit": "2 weitere Betten und 15 Lagerplätze"
+    },
+    "cabin": {
+      "desc": "Zwei Betten. Die ersten zusätzlichen Plätze ziehen Nele und Theo an.",
+      "benefit": "Zwei zusätzliche Betten"
+    },
+    "lumber": {
+      "desc": "Die beste Ausbaustufe verbessert jede Holzlieferung. Kurze Wege sparen Zeit."
+    },
+    "lab": {
+      "name": "Forschungslabor", "desc": "Weise jemanden zu und öffne mit V die Forschung. Funde aus den Dörfern eröffnen neue Möglichkeiten.",
+      "w": 6, "d": 5, "wood": 16, "food": 0, "ticks": 920, "limit": 0,
+      "upgrade": 15, "duration": 880, "day": 1, "after": "garden", "branch":"Forschung",
+      "benefit": "Ein zweiter Arbeitsplatz für die Forschung"
+    }
+  },
+  "cover_height": {"lab": 2900},
+  "attention": {
+    "threshold": 15, "distance_step": 5, "weight": 24, "extra": 2, "first_day": 7,
+    "period": 1800, "warning": 600, "gap": 2400, "interval": 25, "max_history": 80,
+    "fast_every": 5, "large_every": 13
+  },
+  "watch": {"lamp_parts":2, "lower":10, "upper":14, "bonus":6, "camp":7, "scout":6, "dusk":1200, "dawn":360},
+  "patrols": [
+    [[-4,-23],[-1,-23]], [[27,-18],[31,-18]], [[29,19],[32,19]]
+  ]
+}

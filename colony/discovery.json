@@ -1,0 +1,536 @@
+{
+  "branches": {
+    "V": "Versorgung",
+    "L": "Logistik",
+    "B": "Bauwesen",
+    "H": "Medizin",
+    "W": "Wachdienst",
+    "E": "Energie",
+    "A": "Maschinenbau"
+  },
+  "balance": {
+    "trade_wood": 20,
+    "trade_scrap": 4,
+    "laboratory_bonus": 50,
+    "lab_limit": 3,
+    "carrier": [
+      5,
+      25,
+      20,
+      30
+    ],
+    "district_radius": 12,
+    "district_rate": 20,
+    "crew_rate": 25,
+    "builder_rate": 35,
+    "auto_pick_ticks": 120,
+    "kitchen_ticks": 600,
+    "soup": 4,
+    "cellar": 20,
+    "heal_ticks": 100,
+    "heal_hp": 6,
+    "pulse_ticks": 20,
+    "clinic_rate": 50,
+    "history": 3,
+    "warning_hours": 4,
+    "buffer": 20,
+    "wind_hours": [
+      6,
+      18
+    ],
+    "wind_length": 3,
+    "emergency_ticks": 1200,
+    "machine_steel": 1,
+    "machine_parts": 2,
+    "auto_rate": 100,
+    "sort_rate": 25,
+    "saw_ticks": 400,
+    "saw_wood": 4,
+    "links": 3,
+    "profiles": [
+      [
+        2,
+        8
+      ],
+      [
+        6,
+        18
+      ],
+      [
+        12,
+        32
+      ],
+      [
+        20,
+        60
+      ]
+    ],
+    "rest_saved_percent": 20,
+    "meal_saved_percent": 33,
+    "revive_gain": 1,
+    "wind_rate": 100,
+    "charge_cost": 1,
+    "bonus_crop": 1
+  },
+  "projects": {
+    "V1": {
+      "name": "Beetplanung",
+      "seconds": 0,
+      "description": "Jeder Garten liefert zusätzlich ein Gemüse pro Wachstumszyklus.",
+      "prev": [],
+      "all": [
+        [
+          "garden"
+        ]
+      ]
+    },
+    "V2": {
+      "name": "Saatgerät",
+      "seconds": 45,
+      "description": "Alle sechs Sekunden wandert eine freie Portion je Garten direkt ins Lager.",
+      "prev": [
+        "V1"
+      ],
+      "all": [
+        [
+          "food:20"
+        ]
+      ]
+    },
+    "V3": {
+      "name": "Fischrezepte",
+      "seconds": 60,
+      "description": "Die Feldküche kocht alle 30 Sekunden aus je einem Fisch und Gemüse vier Portionen Eintopf.",
+      "prev": [
+        "V1"
+      ],
+      "all": [
+        [
+          "Kochbuch"
+        ]
+      ]
+    },
+    "V4": {
+      "name": "Vorratskeller",
+      "seconds": 90,
+      "description": "Ein Keller bevorratet 20 Portionen Eintopf und gibt sie vor der nächsten knappen Mahlzeit aus.",
+      "prev": [
+        "V2",
+        "V3"
+      ],
+      "all": [
+        [
+          "capacity:60"
+        ]
+      ]
+    },
+    "V5": {
+      "name": "Gemeinschaftstafel",
+      "seconds": 120,
+      "description": "Eine warme Mahlzeit verkürzt den nächsten Schlaf aller Bewohner um ein Drittel.",
+      "prev": [
+        "V4"
+      ],
+      "all": [
+        [
+          "people:9"
+        ],
+        [
+          "H1"
+        ]
+      ]
+    },
+    "L1": {
+      "name": "Warensortierung",
+      "seconds": 0,
+      "description": "Lege im Reiter Lager je Depot fest, ob es Holz, Nahrung oder beides annimmt. Beladene Träger laufen 5 % schneller.",
+      "prev": [],
+      "all": [
+        [
+          "depot"
+        ]
+      ]
+    },
+    "L2": {
+      "name": "Handkarren",
+      "seconds": 45,
+      "description": "Mit einem Handkarren bewegen sich Träger beladen um weitere 25 % schneller.",
+      "prev": [
+        "L1"
+      ],
+      "all": [
+        [
+          "capacity:75"
+        ]
+      ]
+    },
+    "L3": {
+      "name": "Lieferbezirke",
+      "seconds": 60,
+      "description": "Träger bevorzugen Depots im Umkreis von zwölf Feldern. In diesem Bezirk laufen Arbeiten 20 % schneller.",
+      "prev": [
+        "L1"
+      ],
+      "all": [
+        [
+          "Stadtplan"
+        ]
+      ]
+    },
+    "L4": {
+      "name": "Umschlagplatz",
+      "seconds": 90,
+      "description": "Übergabepunkte erhöhen das Tempo beladener Träger um weitere 20 %.",
+      "prev": [
+        "L2",
+        "L3"
+      ],
+      "all": [
+        [
+          "capacity:90"
+        ]
+      ]
+    },
+    "L5": {
+      "name": "Versorgungsnetz",
+      "seconds": 120,
+      "description": "Ein Transportwagen unterstützt alle Träger. Das Tempo steigt beladen um weitere 30 %.",
+      "prev": [
+        "L4"
+      ],
+      "all": [
+        [
+          "capacity:90"
+        ],
+        [
+          "E1"
+        ]
+      ]
+    },
+    "B1": {
+      "name": "Holzrahmen",
+      "seconds": 0,
+      "description": "Du kannst stabilere Palisaden bauen und bestehende Zäune aufwerten.",
+      "prev": [],
+      "all": [
+        [
+          "fences:6"
+        ]
+      ]
+    },
+    "B2": {
+      "name": "Gegengewicht",
+      "seconds": 90,
+      "description": "Tore öffnen rechtzeitig für ankommende Bewohner. Lieferungen gelangen ohne Wartezeit hindurch.",
+      "prev": [
+        "B1"
+      ],
+      "all": [
+        [
+          "Physikbuch"
+        ]
+      ]
+    },
+    "B3": {
+      "name": "Bautrupp",
+      "seconds": 60,
+      "description": "Gemeinsame Baupläne beschleunigen alle Baustellen um 25 %.",
+      "prev": [
+        "B1"
+      ],
+      "all": [
+        [
+          "people:9"
+        ]
+      ]
+    },
+    "B4": {
+      "name": "Elementbau",
+      "seconds": 90,
+      "description": "Vorgefertigte Teile beschleunigen Neu- und Ausbauten um weitere 35 %.",
+      "prev": [
+        "B2",
+        "B3"
+      ],
+      "all": [
+        [
+          "mill"
+        ]
+      ]
+    },
+    "B5": {
+      "name": "Instandhaltung",
+      "seconds": 120,
+      "description": "Die beschädigtesten Barrikaden werden zuerst repariert. Eine Reparatur kostet ein Holz und schont die Reserve.",
+      "prev": [
+        "B4"
+      ],
+      "all": [
+        [
+          "repairs:10",
+          "L2"
+        ]
+      ]
+    },
+    "H1": {
+      "name": "Ruheplan",
+      "seconds": 30,
+      "description": "Abgestimmte Schlafzeiten verkürzen jede Nachtruhe um ein Fünftel.",
+      "prev": [],
+      "all": []
+    },
+    "H2": {
+      "name": "Hausapotheke",
+      "seconds": 60,
+      "description": "Jede Hütte stellt morgens aus einer Portion Nahrung einen Verband her. Die Essensreserve bleibt geschützt.",
+      "prev": [
+        "H1"
+      ],
+      "all": [
+        [
+          "Pflegefibel"
+        ]
+      ]
+    },
+    "H3": {
+      "name": "Tragehilfe",
+      "seconds": 45,
+      "description": "Mit einem fertigen Lazarett erholen sich ausgefallene Wachen doppelt so schnell.",
+      "prev": [
+        "H1"
+      ],
+      "all": [
+        [
+          "people:8"
+        ]
+      ]
+    },
+    "H4": {
+      "name": "Pflegeschicht",
+      "seconds": 90,
+      "description": "Das Lazarett fertigt auch ohne feste Besetzung Verbände mit halbem Tempo.",
+      "prev": [
+        "H2",
+        "H3"
+      ],
+      "all": [
+        [
+          "clinic"
+        ]
+      ]
+    },
+    "H5": {
+      "name": "Rehabilitation",
+      "seconds": 120,
+      "description": "Jede lebende Wache gewinnt außerhalb eines Gefechts alle fünf Sekunden 6 Lebenspunkte zurück.",
+      "prev": [
+        "H4"
+      ],
+      "all": [
+        [
+          "people:10",
+          "V4"
+        ]
+      ]
+    },
+    "W1": {
+      "name": "Spurenkunde",
+      "seconds": 0,
+      "description": "Das Wachbuch im Labor zeigt die Richtung aktuell gesichteter Gruppen.",
+      "prev": [],
+      "all": [
+        [
+          "kills:5"
+        ]
+      ]
+    },
+    "W2": {
+      "name": "Wachwechsel",
+      "seconds": 60,
+      "description": "Mit einem Befehl im Wachbuch schickst du eine freie Wache zum nächsten freien Hochsitz.",
+      "prev": [
+        "W1"
+      ],
+      "all": [
+        [
+          "kills:25"
+        ]
+      ]
+    },
+    "W3": {
+      "name": "Lagekarte",
+      "seconds": 45,
+      "description": "Das Wachbuch hält die letzten drei Sichtungen mit Tag und Uhrzeit fest.",
+      "prev": [
+        "W1"
+      ],
+      "all": [
+        [
+          "Einsatzbericht"
+        ]
+      ]
+    },
+    "W4": {
+      "name": "Frühwarnung",
+      "seconds": 90,
+      "description": "Der Wachdienst warnt vier Spielstunden vor dem nächsten geplanten Angriff und meldet die Gruppengröße.",
+      "prev": [
+        "W2",
+        "W3"
+      ],
+      "all": [
+        [
+          "kills:50",
+          "caches:3"
+        ]
+      ]
+    },
+    "W5": {
+      "name": "Einsatzleitung",
+      "seconds": 120,
+      "description": "Rufe per Befehl die nächste freie Außenwache zum Lagerzelt zurück. Laufende Suchaufträge bleiben bestehen.",
+      "prev": [
+        "W4"
+      ],
+      "all": [
+        [
+          "kills:100",
+          "E4"
+        ]
+      ]
+    },
+    "E1": {
+      "name": "Messplatz",
+      "seconds": 45,
+      "description": "Die Maschinenübersicht zeigt den Strombedarf pro Charge. Betriebe mit Versorgungslücken sind direkt erkennbar.",
+      "prev": [],
+      "all": []
+    },
+    "E2": {
+      "name": "Pufferspeicher",
+      "seconds": 75,
+      "description": "Ein Puffer nimmt bis zu 20 überschüssige Stromeinheiten auf und speist sie bei sinkendem Vorrat zurück.",
+      "prev": [
+        "E1"
+      ],
+      "all": [
+        [
+          "Schaltplan"
+        ]
+      ]
+    },
+    "E3": {
+      "name": "Windmessung",
+      "seconds": 60,
+      "description": "Passende Windfenster verdoppeln morgens und abends für je drei Spielstunden die Leistung der Windräder.",
+      "prev": [
+        "E1"
+      ],
+      "all": [
+        [
+          "wind"
+        ]
+      ]
+    },
+    "E4": {
+      "name": "Lastverteilung",
+      "seconds": 90,
+      "description": "Du kannst einer Maschine bei knappem Strom Vorrang geben. Ihre nächste Charge hat Vorratsschutz.",
+      "prev": [
+        "E2",
+        "E3"
+      ],
+      "all": [
+        [
+          "capacity:75"
+        ]
+      ]
+    },
+    "E5": {
+      "name": "Notbetrieb",
+      "seconds": 150,
+      "description": "Bei Stromausfall läuft jede Minute eine Maschine für eine Charge ohne Antriebsstrom.",
+      "prev": [
+        "E4"
+      ],
+      "all": [
+        [
+          "mill"
+        ],
+        [
+          "L1"
+        ]
+      ]
+    },
+    "A1": {
+      "name": "Riemenantrieb",
+      "seconds": 60,
+      "description": "Rüste einen Betrieb direkt im Reiter Maschinen um. Er arbeitet ohne feste Besetzung mit Strom aus dem Windrad.",
+      "prev": [],
+      "all": [
+        [
+          "mill"
+        ]
+      ]
+    },
+    "A2": {
+      "name": "Sortiertisch",
+      "seconds": 75,
+      "description": "Die Maschine sortiert ihre Ausgaben selbst und verarbeitet Chargen um 25 % schneller.",
+      "prev": [
+        "A1"
+      ],
+      "all": [
+        [
+          "capacity:75"
+        ]
+      ]
+    },
+    "A3": {
+      "name": "Sägeautomat",
+      "seconds": 90,
+      "description": "Das Holzfällerlager lässt sich zum Sägeautomaten umbauen. Es verarbeitet freie Holzvorräte aus dem Wald.",
+      "prev": [
+        "A1"
+      ],
+      "all": [
+        [
+          "Maschinenhandbuch"
+        ]
+      ]
+    },
+    "A4": {
+      "name": "Werksteuerung",
+      "seconds": 120,
+      "description": "Jede Maschine startet unter ihrem Mindestbestand und hält am Zielbestand an. Wähle das passende Profil.",
+      "prev": [
+        "A2",
+        "A3"
+      ],
+      "all": [
+        [
+          "E1"
+        ],
+        [
+          "machines:1"
+        ]
+      ]
+    },
+    "A5": {
+      "name": "Verbundbetrieb",
+      "seconds": 150,
+      "description": "Jede anwesende Laborkraft betreut bis zu drei Maschinen. Ohne Laborpersonal bleibt eine Maschine nutzbar.",
+      "prev": [
+        "A4"
+      ],
+      "all": [
+        [
+          "L4"
+        ],
+        [
+          "E4"
+        ]
+      ]
+    }
+  }
+}

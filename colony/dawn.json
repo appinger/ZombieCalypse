@@ -1,0 +1,11 @@
+{
+  "construction_percent": 185,
+  "slower_builds": ["garden","lumber","cabin","depot","smith","tower","fishery","salvage","foundry"],
+  "wood_ticks": 195,
+  "food_ticks": 192,
+  "initial_berries": 8,
+  "garden_ticks": 170,
+  "garden_pick_ticks": 25,
+  "radio_day": 2,
+  "council_day": 3
+}

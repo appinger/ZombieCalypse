@@ -1,0 +1,14 @@
+{
+  "products": {"salvage": "scrap", "foundry": "steel", "mill": "parts"},
+  "inputs": {"foundry": "scrap", "mill": "steel"},
+  "capacity": 24,
+  "stock_batches": 2,
+  "cart_load": 6,
+  "load_ticks": 24,
+  "travel_ticks": 7,
+  "motor_ticks": 4,
+  "dispatch_ticks": 20,
+  "service_batches": 12,
+  "service_scrap": 1,
+  "assistance_percent": 30
+}

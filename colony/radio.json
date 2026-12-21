@@ -1,0 +1,487 @@
+{
+  "goals": {
+    "garden": "Fertiger Garten",
+    "school": "Schule in Mühlenau durchsucht",
+    "capacity": "Lagerplätze je Ware",
+    "tower": "Hochsitz fertig",
+    "power": "Trafostation durchsucht",
+    "clinic_cache": "Klinik in Hohenfeld durchsucht",
+    "research": "Technologien erforscht",
+    "lamp": "Hochsitz mit Laterne",
+    "waves": "Angriffe überstanden",
+    "villages": "Dörfer mit Fund",
+    "sawmill": "Sägewerk durchsucht",
+    "machines": "Maschine eingebaut",
+    "people": "Bewohner",
+    "kitchen": "Feldküche fertig",
+    "trades": "Funkaufträge abgeschlossen"
+  },
+  "jobs": [
+    {
+      "id": "bruecke",
+      "day": 1,
+      "title": "Die alte Brücke",
+      "from": "Ida",
+      "place": "Westufer",
+      "voice": 0,
+      "message": "Die Bretter unter unserem Wagen geben nach. Vier Balken reichen für den Übergang. Wir können euch einen Topf vom Feuer oder Metall aus dem Wagen überlassen.",
+      "requires": {},
+      "cost": {
+        "wood": 4
+      },
+      "rewards": [
+        {
+          "name": "Feldration",
+          "items": {
+            "stew": 8
+          }
+        },
+        {
+          "name": "Altmetall",
+          "items": {
+            "scrap": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "saat",
+      "day": 1,
+      "title": "Saat für den Hang",
+      "from": "Lene",
+      "place": "Mühlenau",
+      "voice": 1,
+      "message": "Im Hang fällt der erste Frost. Könnt ihr nach der ersten Aussaat etwas Gemüse abgeben? In unserer Scheune liegen noch Baustahl und ein Sanitätskoffer.",
+      "requires": {
+        "garden": 1
+      },
+      "cost": {
+        "food": 5
+      },
+      "rewards": [
+        {
+          "name": "Baustahl",
+          "items": {
+            "steel": 2
+          }
+        },
+        {
+          "name": "Erste Hilfe",
+          "items": {
+            "meds": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "schule",
+      "day": 2,
+      "title": "Das Dach der Schule",
+      "from": "Lene",
+      "place": "Mühlenau",
+      "voice": 1,
+      "message": "Es regnet ins Klassenzimmer. Schaut bei der Schule vorbei und spendet Material fürs Dach. Der Hausmeister hat zwei alte Akkus und einen Vorrat an Suppen gefunden.",
+      "requires": {
+        "school": 1
+      },
+      "cost": {
+        "wood": 7,
+        "scrap": 2
+      },
+      "rewards": [
+        {
+          "name": "Akkupaar",
+          "items": {
+            "battery": 2
+          }
+        },
+        {
+          "name": "Suppenküche",
+          "items": {
+            "stew": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "faehre",
+      "day": 3,
+      "title": "Eine zweite Fähre",
+      "from": "Ida",
+      "place": "Westufer",
+      "voice": 0,
+      "message": "Die Brücke hält. Jetzt fehlt ein Fährdienst für die Höfe am Fluss. Wir brauchen Holz und einen Platz, an dem wir die Ware vor dem Weitertransport sammeln können.",
+      "requires": {
+        "bruecke": 1,
+        "capacity": 75
+      },
+      "cost": {
+        "wood": 10
+      },
+      "rewards": [
+        {
+          "name": "Ersatzteile",
+          "items": {
+            "parts": 3
+          }
+        },
+        {
+          "name": "Fanggut",
+          "items": {
+            "fish": 12,
+            "meds": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "funkmast",
+      "day": 4,
+      "title": "Kabel im Sturm",
+      "from": "Piet",
+      "place": "Steinried",
+      "voice": 2,
+      "message": "Vom Hochsitz könnt ihr die Antenne der Trafostation sehen. Wir müssen die Leitungen ersetzen. Können wir im Gegenzug euren Stromvorrat auffüllen oder euch Stahl liefern?",
+      "requires": {
+        "tower": 1,
+        "power": 1
+      },
+      "cost": {
+        "scrap": 4,
+        "battery": 1
+      },
+      "rewards": [
+        {
+          "name": "Stromreserve",
+          "items": {
+            "charge": 18
+          }
+        },
+        {
+          "name": "Stahlpaket",
+          "items": {
+            "steel": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "klinik",
+      "day": 5,
+      "title": "Nacht in der Klinik",
+      "from": "Ada",
+      "place": "Hohenfeld",
+      "voice": 3,
+      "message": "Die Krankenstation ist zugänglich. Bringt bitte warme Mahlzeiten für die Nachtschicht. Aus dem alten Rettungswagen können wir Verbände oder Bauteile ausbauen.",
+      "requires": {
+        "clinic_cache": 1
+      },
+      "cost": {
+        "stew": 7
+      },
+      "rewards": [
+        {
+          "name": "Pflegepaket",
+          "items": {
+            "meds": 6
+          }
+        },
+        {
+          "name": "Werkzeugkiste",
+          "items": {
+            "parts": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "archiv",
+      "day": 6,
+      "title": "Karten auf Papier",
+      "from": "Lene",
+      "place": "Mühlenau",
+      "voice": 1,
+      "message": "Die Schulbibliothek ist trocken. Könnt ihr unsere Aufzeichnungen im Labor sortieren und Papier für eine zweite Ausgabe liefern? Dafür teilen wir den Vorrat der Schule.",
+      "requires": {
+        "schule": 1,
+        "research": 4
+      },
+      "cost": {
+        "wood": 6,
+        "food": 5
+      },
+      "rewards": [
+        {
+          "name": "Bergungskiste",
+          "items": {
+            "scrap": 12,
+            "steel": 3
+          }
+        },
+        {
+          "name": "Starthilfe",
+          "items": {
+            "battery": 2,
+            "parts": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "nacht",
+      "day": 7,
+      "title": "Das Licht am Grat",
+      "from": "Piet",
+      "place": "Steinried",
+      "voice": 2,
+      "message": "Der Nebel verdeckt den Pass. Eine Laterne auf eurem Hochsitz zeigt unseren Trägern den Weg. Sie brauchen Strom für die Nacht und lassen euch ein Paket zurück.",
+      "requires": {
+        "lamp": 1
+      },
+      "cost": {
+        "charge": 8
+      },
+      "rewards": [
+        {
+          "name": "Trockenvorrat",
+          "items": {
+            "fish": 12,
+            "stew": 12
+          }
+        },
+        {
+          "name": "Werkstattgut",
+          "items": {
+            "steel": 5,
+            "parts": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "zelt",
+      "day": 8,
+      "title": "Nach der siebten Nacht",
+      "from": "Ida",
+      "place": "Westufer",
+      "voice": 0,
+      "message": "Ihr habt die erste große Welle überstanden. Unsere Zimmerleute können das Lagerzelt ausbessern oder unsere Apotheke öffnen. Dafür brauchen wir Vorräte für den Rückweg.",
+      "requires": {
+        "waves": 3
+      },
+      "cost": {
+        "food": 9,
+        "wood": 5
+      },
+      "rewards": [
+        {
+          "name": "Zimmerleute",
+          "items": {
+            "repair": 120
+          }
+        },
+        {
+          "name": "Apothekenkiste",
+          "items": {
+            "meds": 8,
+            "stew": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "netz",
+      "day": 9,
+      "title": "Das Tal hört zu",
+      "from": "Ada",
+      "place": "Hohenfeld",
+      "voice": 3,
+      "message": "Wir hören Stimmen aus allen drei Dörfern. Bestätigt die Verbindung vor Ort und versorgt die Relais mit Strom. Ein Wagen kann euch danach anfahren.",
+      "requires": {
+        "villages": 3
+      },
+      "cost": {
+        "charge": 10,
+        "parts": 3
+      },
+      "rewards": [
+        {
+          "name": "Hofschmiede",
+          "items": {
+            "steel": 10,
+            "scrap": 8
+          }
+        },
+        {
+          "name": "Feldlazarett",
+          "items": {
+            "meds": 10,
+            "stew": 16
+          }
+        }
+      ]
+    },
+    {
+      "id": "maschine",
+      "day": 10,
+      "title": "Die letzte Säge",
+      "from": "Piet",
+      "place": "Steinried",
+      "voice": 2,
+      "message": "Im Sägewerk steht noch eine Maschine. Sobald euer erster Antrieb eingebaut ist, könnt ihr uns mit einer Lieferung Stahl helfen. Dafür teilen wir den Ertrag.",
+      "requires": {
+        "sawmill": 1,
+        "machines": 1
+      },
+      "cost": {
+        "steel": 6
+      },
+      "rewards": [
+        {
+          "name": "Schnittholz",
+          "items": {
+            "wood": 24
+          }
+        },
+        {
+          "name": "Antriebsteile",
+          "items": {
+            "parts": 7,
+            "charge": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "versammlung",
+      "day": 11,
+      "title": "Ein Tisch für alle",
+      "from": "Lene",
+      "place": "Mühlenau",
+      "voice": 1,
+      "message": "Wir laden die Familien aus dem Tal zum Essen ein. Von euch fehlen noch Fisch und Eintopf. Der Markt bietet euch dafür eine Wahl zwischen Bau- und Stromvorräten.",
+      "requires": {
+        "people": 9,
+        "kitchen": 1
+      },
+      "cost": {
+        "fish": 6,
+        "stew": 6
+      },
+      "rewards": [
+        {
+          "name": "Neubau",
+          "items": {
+            "wood": 14,
+            "parts": 5
+          }
+        },
+        {
+          "name": "Netzreserve",
+          "items": {
+            "charge": 24,
+            "battery": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "karawane",
+      "day": 12,
+      "title": "Der letzte Lieferwagen",
+      "from": "Ida",
+      "place": "Westufer",
+      "voice": 0,
+      "message": "Vier bestätigte Lieferungen genügen als Empfehlung für den großen Konvoi. Für den letzten Wagen fehlen Bleche und Scharniere. Welchen Laderaum sollen wir öffnen?",
+      "requires": {
+        "trades": 4,
+        "capacity": 90
+      },
+      "cost": {
+        "scrap": 10,
+        "parts": 3
+      },
+      "rewards": [
+        {
+          "name": "Bautrupp",
+          "items": {
+            "repair": 160,
+            "steel": 6
+          }
+        },
+        {
+          "name": "Winterküche",
+          "items": {
+            "stew": 22,
+            "fish": 12
+          }
+        }
+      ]
+    },
+    {
+      "id": "rueckweg",
+      "day": 14,
+      "title": "Rückweg im Regen",
+      "from": "Ada",
+      "place": "Hohenfeld",
+      "voice": 3,
+      "message": "Die Straße in die Klinik steht unter Wasser. Die Nachtschicht braucht weitere Verbände und Strom. Wenn ihr das Netz haltet, können wir ein Team oder Material schicken.",
+      "requires": {
+        "klinik": 1,
+        "waves": 6
+      },
+      "cost": {
+        "meds": 4,
+        "charge": 12
+      },
+      "rewards": [
+        {
+          "name": "Bergungsteam",
+          "items": {
+            "repair": 200
+          }
+        },
+        {
+          "name": "Bauvorrat",
+          "items": {
+            "parts": 9,
+            "steel": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "morgen",
+      "day": 15,
+      "title": "Bis zum Morgengrauen",
+      "from": "Piet",
+      "place": "Talverbund",
+      "voice": 2,
+      "message": "Die drei Dörfer senden gemeinsam. Der letzte Wagen schafft es vor Einbruch der Nacht zu euch. Helft den Fahrern mit einer letzten Ladung für ihre Familien.",
+      "requires": {
+        "waves": 6,
+        "villages": 3
+      },
+      "cost": {
+        "food": 10,
+        "steel": 5
+      },
+      "rewards": [
+        {
+          "name": "Zelt und Vorrat",
+          "items": {
+            "repair": 220,
+            "stew": 18
+          }
+        },
+        {
+          "name": "Versorgung",
+          "items": {
+            "meds": 12,
+            "stew": 26
+          }
+        }
+      ]
+    }
+  ]
+}

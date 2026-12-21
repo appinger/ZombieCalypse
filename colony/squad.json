@@ -1,0 +1,8 @@
+{
+  "escort_interval": 10,
+  "escort_distance_mm": 2500,
+  "talent_rank": 1,
+  "scout_bonus": 4,
+  "endurance_mm": 16,
+  "care_bonus": 12
+}

@@ -1,0 +1,30 @@
+{
+  "opening": {"wood": 12, "food": 17},
+  "balance": {
+    "wood": {"work_ticks": 154, "amount": 1},
+    "lumber_bonus": 3,
+    "food": {"work_ticks": 158, "amount": 2},
+    "garden_grow_ticks": 148,
+    "garden_pick_ticks": 40,
+    "garden_yield": 3
+  },
+  "plans": {
+    "lumber": {"after": "garden", "day": 1},
+    "fishery": {"after": "garden", "day": 1},
+    "depot": {"after": "lumber", "day": 1},
+    "smith": {"after": "lumber", "day": 1},
+    "lab": {"after": "garden", "day": 2},
+    "kitchen": {"after": "garden", "day": 2}
+  },
+  "barrier_after": "garden",
+  "barrier_start_ticks": 36,
+  "barrier_piece_ticks": 10,
+  "lumber_benefit": "Drei Holz mehr je Lieferung",
+  "return_mm": 1600,
+  "recovery": {
+    "truck": {"wood": 7, "food": 4},
+    "van": {"wood": 3, "food": 9},
+    "car": {"wood": 6, "food": 5},
+    "crates": {"wood": 8, "food": 6}
+  }
+}

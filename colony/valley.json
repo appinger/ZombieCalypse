@@ -1,0 +1,51 @@
+{
+  "villages": [
+    {"name":"Mühlenau","point":[0,-24],"radius":11},
+    {"name":"Steinried","point":[29,-21],"radius":12},
+    {"name":"Hohenfeld","point":[30,19],"radius":12}
+  ],
+  "caches": [
+    {"kind":"crates","point":[-3,-26],"village":"Mühlenau","theme":"school","name":"Mühlenau · Schule","artifact":"Physikbuch","loot":{"battery":1,"parts":3}},
+    {"kind":"crates","point":[4,-27],"village":"Mühlenau","theme":"inn","name":"Mühlenau · Gasthaus","artifact":"Kochbuch","loot":{"stew":12,"fish":4}},
+    {"kind":"crates","point":[26,-22],"village":"Steinried","theme":"sawmill","name":"Steinried · Sägewerk","artifact":"Maschinenhandbuch","loot":{"scrap":8,"parts":4}},
+    {"kind":"crates","point":[34,-17],"village":"Steinried","theme":"power","name":"Steinried · Trafostation","artifact":"Schaltplan","loot":{"battery":3,"charge":6}},
+    {"kind":"crates","point":[28,24],"village":"Hohenfeld","theme":"hall","name":"Hohenfeld · Rathaus","artifact":"Stadtplan","loot":{"steel":5,"parts":3}},
+    {"kind":"crates","point":[34,15],"village":"Hohenfeld","theme":"clinic","name":"Hohenfeld · Klinik","artifact":"Pflegefibel","loot":{"meds":7,"stew":4}},
+    {"kind":"crates","point":[35,24],"village":"Hohenfeld","theme":"watch","name":"Hohenfeld · Wachhaus","artifact":"Einsatzbericht","loot":{"scrap":5,"steel":4}}
+  ],
+  "blocked": [
+    {"point":[-10,-27],"extent":[2,2],"kind":"house","theme":"windmill"},
+    {"point":[10,-27],"extent":[2,1],"kind":"house","theme":"cottage"},
+    {"point":[25,-27],"extent":[2,1],"kind":"house","theme":"siding"},
+    {"point":[34,-25],"extent":[2,2],"kind":"house","theme":"kiln"},
+    {"point":[25,10],"extent":[2,1],"kind":"house","theme":"chapel"},
+    {"point":[34,9],"extent":[1,1],"kind":"house","theme":"cottage"},
+    {"point":[17,-28],"extent":[3,2],"kind":"rock","height":6.2},
+    {"point":[22,-29],"extent":[1,1],"kind":"rock","height":3.2},
+    {"point":[35,-5],"extent":[2,3],"kind":"rock","height":4.6},
+    {"point":[31,-6],"extent":[1,1],"kind":"rock","height":3.1},
+    {"point":[8,28],"extent":[4,2],"kind":"rock","height":5.5},
+    {"point":[14,29],"extent":[2,1],"kind":"rock","height":3.1},
+    {"point":[-12,14],"extent":[1,2],"kind":"rock","height":2.4}
+  ],
+  "roads": [
+    {"surface":"asphalt","width":3.72,"points":[[-14,-21],[-9,-22],[-2,-21.8],[5,-22.1],[12,-21.2],[17,-20],[21,-19.2],[25,-18.5],[28.8,-18],[29.8,-16.3],[29.6,-11],[28.5,-5.7],[28.1,-1.7],[28,4],[28.6,9],[29.7,13.7],[29.5,17],[28.4,19.5],[26,20.8],[19,22.3],[13,22.7],[6,22.3],[-1,22.3],[-5,21.5],[-10,19.9],[-14,19.2]]},
+    {"surface":"asphalt","width":2.96,"points":[[29.4,-12.1],[34,-13.1],[42,-12.9]]},
+    {"surface":"asphalt","width":2.84,"points":[[29.1,18.9],[35,18.6],[42,19.5]]},
+    {"surface":"gravel","width":2.36,"points":[[-1.2,-21.8],[-1.3,-19.9],[-1.64,-18.7],[-2.25,-16],[-3.7,-13.7],[-4.7,-10.9],[-4.2,-6.8],[-3.97,-3.6],[-4.3,1.3],[-4.6,5],[-4.06,9.3],[-4.4,12.5],[-3.4,16],[-3.26,19.1],[-3,22]]},
+    {"surface":"gravel","width":1.36,"points":[[-10,-25],[-9.8,-22]]},
+    {"surface":"gravel","width":1.56,"points":[[-3,-24.7],[-2.8,-22.1]]},
+    {"surface":"gravel","width":1.34,"points":[[4,-25.7],[4.4,-22.2]]},
+    {"surface":"gravel","width":1.72,"points":[[10,-25.5],[9.6,-21.5]]},
+    {"surface":"gravel","width":1.66,"points":[[26,-20.6],[26,-18.5]]},
+    {"surface":"gravel","width":2.08,"points":[[24.7,-25.6],[28.9,-24.6],[29.65,-22.3],[29.6,-16.5]]},
+    {"surface":"gravel","width":1.87,"points":[[34,-22.5],[29.4,-22.1]]},
+    {"surface":"gravel","width":1.84,"points":[[34,-15.7],[33.5,-13.1]]},
+    {"surface":"gravel","width":1.88,"points":[[25,11.3],[28.9,12.1]]},
+    {"surface":"gravel","width":1.62,"points":[[34,10.36],[29.1,11.28]]},
+    {"surface":"gravel","width":2.06,"points":[[29.2,15],[26,15],[25,16.3],[24.8,19.2],[25.7,20.7]]},
+    {"surface":"gravel","width":1.74,"points":[[34,16.4],[34,18.7]]},
+    {"surface":"gravel","width":2.22,"points":[[31,18.7],[31.4,21],[31.6,24],[31.5,26.8],[29.1,26.5],[28,25.4]]},
+    {"surface":"gravel","width":1.57,"points":[[35,25.3],[34.6,26.3],[31.4,26.5]]}
+  ]
+}

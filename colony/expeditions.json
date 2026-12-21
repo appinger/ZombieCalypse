@@ -1,0 +1,37 @@
+{
+  "window_days": 2,
+  "offers": [
+    {"name":"Sanitätstasche","item":"meds","quantity":4,"wood_cost":0,"time":7,"noise":0},
+    {"name":"Werkzeugkoffer","item":"parts","quantity":5,"wood_cost":2,"time":3,"noise":1},
+    {"name":"Blechkiste","item":"scrap","quantity":12,"wood_cost":0,"time":2,"noise":3},
+    {"name":"Feldküche","item":"stew","quantity":8,"wood_cost":0,"time":6,"noise":0},
+    {"name":"Stahlträger","item":"steel","quantity":7,"wood_cost":2,"time":5,"noise":2},
+    {"name":"Notstromkoffer","item":"cells","quantity":6,"wood_cost":3,"time":4,"noise":2}
+  ],
+  "events": [
+    {"name":"Der umgestürzte Zug","text":"Hinter dem Bahndamm liegen Vorräte. Der Kran würde im ganzen Tal widerhallen.","choices":[
+      {"title":"Von Hand bergen","cost":"food","price":3,"item":"scrap","quantity":5,"noise":0},
+      {"title":"Kran starten","cost":"wood","price":3,"item":"steel","quantity":7,"noise":3}]},
+    {"name":"Licht im Forst","text":"Ein fremder Trupp bittet um Hilfe. Wollt ihr ihn versorgen oder einen Handel anbieten?","choices":[
+      {"title":"Proviant teilen","cost":"food","price":5,"item":"meds","quantity":3,"noise":-2},
+      {"title":"Werkzeug tauschen","cost":"wood","price":4,"item":"parts","quantity":6,"noise":1}]},
+    {"name":"Der alte Rundfunk","text":"Das Funkgerät empfängt einen Notruf. Die letzte Batterie reicht für einen Versuch.","choices":[
+      {"title":"Position senden","cost":"food","price":2,"item":"parts","quantity":4,"noise":2},
+      {"title":"Still mithören","cost":"food","price":3,"item":"stew","quantity":5,"noise":-1}]},
+    {"name":"Hochwasser","text":"Die Brücke droht zu brechen. Am Ufer hängen Kisten im Treibholz.","choices":[
+      {"title":"Das Ufer sichern","cost":"wood","price":4,"item":"stew","quantity":9,"noise":0},
+      {"title":"Die Kisten öffnen","cost":"food","price":4,"item":"cells","quantity":10,"noise":3}]},
+    {"name":"Unter der Klinik","text":"Die Notbeleuchtung im Keller flackert. Ihr könnt nur einen Raum erreichen.","choices":[
+      {"title":"Apotheke öffnen","cost":"wood","price":3,"item":"meds","quantity":6,"noise":1},
+      {"title":"Keller leeren","cost":"food","price":3,"item":"scrap","quantity":7,"noise":-2}]},
+    {"name":"Sturm über dem Pass","text":"Ein Windrad ist umgekippt. Nutzt den Sturm als Deckung oder setzt die Säge ein.","choices":[
+      {"title":"Kabel lösen","cost":"food","price":4,"item":"cells","quantity":5,"noise":-1},
+      {"title":"Turm zerlegen","cost":"wood","price":2,"item":"steel","quantity":8,"noise":3}]},
+    {"name":"Spuren im Schnee","text":"Frische Spuren führen in ein verlassenes Lager. Der Rückweg wird bald verwehen.","choices":[
+      {"title":"Hintertür nehmen","cost":"food","price":3,"item":"parts","quantity":2,"noise":-2},
+      {"title":"Tor aufbrechen","cost":"wood","price":3,"item":"stew","quantity":13,"noise":2}]},
+    {"name":"Die letzte Fähre","text":"Am Anleger steht ein Fischer. Was soll er vor Einbruch der Nacht noch übersetzen?","choices":[
+      {"title":"Heilmittel","cost":"food","price":4,"item":"meds","quantity":5,"noise":0},
+      {"title":"Maschinenteile","cost":"wood","price":4,"item":"parts","quantity":9,"noise":3}]}
+  ]
+}

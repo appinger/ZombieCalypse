@@ -1,0 +1,25 @@
+{
+  "days": [1, 2, 4, 6, 8, 10, 12, 14],
+  "minute": 1050,
+  "window_minutes": 180,
+  "fall_ticks": 240,
+  "packs": [
+    {"food": 8, "item": "wood", "amount": 0, "patrols": 1},
+    {"food": 10, "item": "wood", "amount": 12, "patrols": 3}
+  ],
+  "rotation_day": 4,
+  "rotation": [
+    [
+      {"food": 5, "item": "meds", "amount": 2, "patrols": 1},
+      {"food": 8, "item": "parts", "amount": 4, "patrols": 3}
+    ],
+    [
+      {"food": 6, "item": "steel", "amount": 2, "patrols": 1},
+      {"food": 9, "item": "battery", "amount": 3, "patrols": 3}
+    ],
+    [
+      {"food": 8, "item": "parts", "amount": 1, "patrols": 1},
+      {"food": 6, "item": "steel", "amount": 5, "patrols": 3}
+    ]
+  ]
+}

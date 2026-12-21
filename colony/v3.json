@@ -1,0 +1,831 @@
+{
+  "map": {
+    "min_x": -13,
+    "max_x": 37,
+    "min_z": -30,
+    "max_z": 30,
+    "clearance": 2,
+    "border": 1,
+    "source_radius": 1,
+    "tent": [
+      0,
+      0
+    ]
+  },
+  "opening": {
+    "wood": 0,
+    "food": 12,
+    "people": 8,
+    "capacity": 40,
+    "beds": 8
+  },
+  "balance": {
+    "meal_ticks": 800,
+    "ration": 1,
+    "hungry_rate": 55,
+    "target_meals": 2,
+    "walk_mm": 91,
+    "loaded_mm": 77,
+    "zombie_mm": 16,
+    "retry_ticks": 16,
+    "wood": {
+      "work_ticks": 74,
+      "amount": 3
+    },
+    "food": {
+      "work_ticks": 65,
+      "amount": 3
+    },
+    "garden_pick_ticks": 24,
+    "wood_stock": 45,
+    "food_stock": 18,
+    "wood_regrow_ticks": 104,
+    "food_regrow_ticks": 510,
+    "garden_grow_ticks": 120,
+    "garden_limit": 12,
+    "garden_yield": 3,
+    "depot_capacity": 35,
+    "lumber_bonus": 1,
+    "extra_beds": 2,
+    "zombie_rest_ticks": 44,
+    "crew_limit": 2,
+    "batch_ticks": 180,
+    "batch_size": 10,
+    "batch_cost": 2,
+    "watch_range": 14,
+    "guard_range": 10,
+    "quiver": 10,
+    "initial_arrows": 9,
+    "shot_delay": 32,
+    "enemy_hp": 3,
+    "guard_speed": 121,
+    "tent_beds": 2,
+    "tent_storage": 15,
+    "arrow_capacity": 32,
+    "guard_health": 100,
+    "harm_range": 3,
+    "harm_period": 28,
+    "harm": 12,
+    "recovery_period": 45,
+    "recovery": 6,
+    "safe_time": 100,
+    "respawn": 5400,
+    "experience": 10,
+    "kill_experience": 20,
+    "rank_step": 30,
+    "range_bonus": 3,
+    "delay_bonus": 10,
+    "armor": 5,
+    "sprint": 42,
+    "bolt_power": 2,
+    "bolt_cost": 3,
+    "bolt_ticks": 240,
+    "bolt_size": 4,
+    "gear_rank": 3,
+    "revive": 360
+  },
+  "catalog": {
+    "tent": {
+      "name": "Lagerzelt",
+      "desc": "Erstes Zuhause und gemeinsamer Vorrat der Siedlung.",
+      "w": 6,
+      "d": 6,
+      "wood": 0,
+      "food": 0,
+      "ticks": 0,
+      "limit": 1,
+      "upgrade": 14,
+      "duration": 1080,
+      "benefit": "2 Betten und 15 Lagerplätze"
+    },
+    "garden": {
+      "name": "Gemüsegarten",
+      "desc": "Liefert regelmäßig Gemüse zum Abholen.",
+      "w": 6,
+      "d": 5,
+      "wood": 8,
+      "food": 1,
+      "ticks": 840,
+      "limit": 0,
+      "upgrade": 10,
+      "duration": 940,
+      "benefit": "Doppelte Erntekapazität"
+    },
+    "lumber": {
+      "name": "Holzfällerlager",
+      "desc": "Jede Holzlieferung bringt ein Holz mehr.",
+      "w": 6,
+      "d": 5,
+      "wood": 10,
+      "food": 0,
+      "ticks": 940,
+      "limit": 1,
+      "upgrade": 14,
+      "duration": 1040,
+      "benefit": "Ein Holz mehr je Lieferung"
+    },
+    "cabin": {
+      "name": "Wohnhütte",
+      "desc": "Zwei Betten und Platz für Nele als neunte Bewohnerin.",
+      "w": 6,
+      "d": 6,
+      "wood": 12,
+      "food": 0,
+      "ticks": 1080,
+      "limit": 1,
+      "upgrade": 16,
+      "duration": 1280,
+      "benefit": "2 Betten und Theo"
+    },
+    "depot": {
+      "name": "Lager",
+      "desc": "Neuer Abladeort und 35 Plätze mehr je Ware.",
+      "w": 5,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "ticks": 1000,
+      "limit": 0,
+      "upgrade": 16,
+      "duration": 1200,
+      "benefit": "35 weitere Plätze je Ware"
+    },
+    "smith": {
+      "name": "Waffenschmied",
+      "desc": "Fertigt Pfeile aus Holz und beliefert Hochsitze.",
+      "w": 6,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "limit": 0,
+      "ticks": 1140,
+      "upgrade": 16,
+      "duration": 1260,
+      "benefit": "Munitionsmacher und Bolzen",
+      "after": "garden"
+    },
+    "tower": {
+      "name": "Hochsitz",
+      "desc": "Schicke einen Bogenschützen hinauf. Braucht Pfeile.",
+      "w": 6,
+      "d": 5,
+      "wood": 12,
+      "food": 0,
+      "limit": 0,
+      "ticks": 1020,
+      "upgrade": 14,
+      "duration": 1180,
+      "benefit": "Oberdeck für genau eine weitere Wache · 26 m",
+      "after": "smith"
+    },
+    "kitchen": {
+      "name": "Feldküche",
+      "desc": "Kocht Vorräte ein. Eintopf sättigt zuerst.",
+      "w": 6,
+      "d": 5,
+      "wood": 10,
+      "food": 0,
+      "ticks": 840,
+      "limit": 1,
+      "upgrade": 13,
+      "duration": 960,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 1,
+      "after": "garden",
+      "branch": "Ernährung",
+      "recipe": {
+        "inputs": {
+          "food": 4,
+          "wood": 1
+        },
+        "product": "stew",
+        "yield_by_level": [
+          7,
+          10
+        ],
+        "ticks": 420
+      }
+    },
+    "salvage": {
+      "name": "Schrottplatz",
+      "desc": "Zerlegt Altgeräte aus dem Umland in Schrott.",
+      "w": 6,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "ticks": 960,
+      "limit": 1,
+      "upgrade": 17,
+      "duration": 1080,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 2,
+      "after": "lumber",
+      "branch": "Bergung",
+      "recipe": {
+        "inputs": {},
+        "product": "scrap",
+        "yield_by_level": [
+          4,
+          6
+        ],
+        "ticks": 300
+      }
+    },
+    "foundry": {
+      "name": "Gießerei",
+      "desc": "Veredelt Schrott zu Stahl. Braucht Brennholz.",
+      "w": 6,
+      "d": 5,
+      "wood": 16,
+      "food": 0,
+      "ticks": 1100,
+      "limit": 1,
+      "upgrade": 19,
+      "duration": 1220,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 2,
+      "after": "salvage",
+      "branch": "Metall",
+      "recipe": {
+        "inputs": {
+          "scrap": 3,
+          "wood": 1
+        },
+        "product": "steel",
+        "yield_by_level": [
+          2,
+          3
+        ],
+        "ticks": 340
+      }
+    },
+    "clinic": {
+      "name": "Lazarett",
+      "desc": "Verbände versorgen verletzte Wachen automatisch.",
+      "w": 6,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "ticks": 900,
+      "limit": 1,
+      "upgrade": 17,
+      "duration": 1020,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 3,
+      "after": "garden",
+      "branch": "Medizin",
+      "recipe": {
+        "inputs": {
+          "food": 2
+        },
+        "product": "meds",
+        "yield_by_level": [
+          2,
+          3
+        ],
+        "ticks": 420
+      }
+    },
+    "mill": {
+      "name": "Werkstatt",
+      "desc": "Fertigt Präzisionsteile für Reparatur und Ausrüstung.",
+      "w": 6,
+      "d": 5,
+      "wood": 18,
+      "food": 0,
+      "ticks": 1180,
+      "limit": 1,
+      "upgrade": 21,
+      "duration": 1300,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 3,
+      "after": "foundry",
+      "branch": "Mechanik",
+      "recipe": {
+        "inputs": {
+          "steel": 2,
+          "wood": 1
+        },
+        "product": "parts",
+        "yield_by_level": [
+          3,
+          4
+        ],
+        "ticks": 380
+      }
+    },
+    "arsenal": {
+      "name": "Arsenal",
+      "desc": "Liefert Energiezellen für die Impulsarmbrust ab Rang 3.",
+      "w": 6,
+      "d": 5,
+      "wood": 20,
+      "food": 0,
+      "ticks": 1260,
+      "limit": 1,
+      "upgrade": 23,
+      "duration": 1380,
+      "benefit": "Zweiter Arbeitsplatz und mehr Ertrag je Charge",
+      "day": 4,
+      "after": "mill",
+      "branch": "Rüstung",
+      "recipe": {
+        "inputs": {
+          "parts": 2,
+          "steel": 1,
+          "charge": 3
+        },
+        "product": "cells",
+        "yield_by_level": [
+          10,
+          15
+        ],
+        "ticks": 320
+      }
+    },
+    "fishery": {
+      "name": "Fischersteg",
+      "desc": "Nur am Fluss. Frischer Fisch ergänzt die Mahlzeiten.",
+      "w": 6,
+      "d": 5,
+      "wood": 9,
+      "food": 0,
+      "ticks": 860,
+      "limit": 1,
+      "upgrade": 12,
+      "duration": 980,
+      "day": 1,
+      "after": "",
+      "branch": "Fischfang",
+      "benefit": "Höherer Ertrag je Charge",
+      "recipe": {
+        "inputs": {},
+        "product": "fish",
+        "yield_by_level": [
+          4,
+          6
+        ],
+        "ticks": 310
+      }
+    },
+    "wind": {
+      "name": "Windrad",
+      "desc": "Lädt das Netz automatisch. Bau mit 2 Batterien und 2 Stahl.",
+      "w": 6,
+      "d": 5,
+      "wood": 14,
+      "food": 0,
+      "ticks": 1070,
+      "limit": 1,
+      "upgrade": 17,
+      "duration": 1190,
+      "day": 3,
+      "after": "foundry",
+      "branch": "Strom",
+      "benefit": "Höherer Ertrag je Charge",
+      "recipe": {
+        "inputs": {},
+        "product": "charge",
+        "yield_by_level": [
+          4,
+          6
+        ],
+        "ticks": 240
+      },
+      "materials": {
+        "battery": 2,
+        "steel": 2
+      }
+    }
+  },
+  "people": [
+    {
+      "name": "Jonas",
+      "trait": "Naturverbunden",
+      "bio": "Kennt die alten Waldpfade. Sammelt Holz 25 % schneller.",
+      "job": "wood",
+      "specialty": "wood",
+      "work_rate": 125,
+      "start": [
+        -3,
+        4
+      ]
+    },
+    {
+      "name": "Mara",
+      "trait": "Aufmerksam",
+      "bio": "Erkennt essbare Beeren sofort. Erntet 30 % schneller.",
+      "job": "food",
+      "specialty": "food",
+      "work_rate": 130,
+      "start": [
+        -2,
+        5
+      ]
+    },
+    {
+      "name": "Deniz",
+      "trait": "Tüftler",
+      "bio": "Baut 40 % schneller. Hilft zwischen Aufträgen im Wald.",
+      "job": "build",
+      "specialty": "build",
+      "work_rate": 140,
+      "start": [
+        -1,
+        4
+      ]
+    },
+    {
+      "name": "Ben",
+      "trait": "Ausdauernd",
+      "bio": "War Kurier. Geht mit einer Ladung 25 % schneller.",
+      "job": "auto",
+      "specialty": "auto",
+      "loaded_rate": 125,
+      "start": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "Leni",
+      "trait": "Geduldig",
+      "bio": "Zieht Gemüse groß. Trägt eine Portion mehr pro Ernte.",
+      "job": "food",
+      "specialty": "food",
+      "extra": 1,
+      "start": [
+        2,
+        5
+      ]
+    },
+    {
+      "name": "Oskar",
+      "trait": "Kraftvoll",
+      "bio": "Packt kräftig an. Trägt ein Holz mehr pro Lieferung.",
+      "job": "wood",
+      "specialty": "wood",
+      "extra": 1,
+      "start": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Silas",
+      "trait": "Ruhig",
+      "bio": "Bleibt auf seinem Posten und hält nahe Infizierte auf.",
+      "start": [
+        -4,
+        3
+      ],
+      "job": "guard",
+      "specialty": "guard"
+    },
+    {
+      "name": "Juna",
+      "trait": "Wachsam",
+      "bio": "Patrouilliert am Waldrand. Du bestimmst ihr Ziel.",
+      "start": [
+        4,
+        3
+      ],
+      "job": "guard",
+      "specialty": "guard"
+    },
+    {
+      "name": "Nele",
+      "trait": "Vielseitig",
+      "bio": "Zieht in die erste Hütte ein. Arbeitet 15 % schneller.",
+      "job": "auto",
+      "specialty": "auto",
+      "work_rate": 115
+    },
+    {
+      "name": "Theo",
+      "trait": "Geschickt",
+      "bio": "Zieht nach dem Hüttenausbau ein. Baut 20 % schneller.",
+      "job": "build",
+      "specialty": "build",
+      "work_rate": 120
+    }
+  ],
+  "sources": [
+    {
+      "kind": "wood",
+      "point": [
+        -9,
+        -9
+      ]
+    },
+    {
+      "kind": "wood",
+      "point": [
+        13,
+        -15
+      ]
+    },
+    {
+      "kind": "wood",
+      "point": [
+        19,
+        12
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        -8,
+        7
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        9,
+        14
+      ]
+    },
+    {
+      "kind": "food",
+      "point": [
+        18,
+        -6
+      ]
+    }
+  ],
+  "forest_paths": [
+    [
+      [
+        28,
+        -11
+      ],
+      [
+        28,
+        -8
+      ]
+    ],
+    [
+      [
+        8,
+        -22
+      ],
+      [
+        11,
+        -22
+      ]
+    ]
+  ],
+  "campaign": {
+    "minute_ticks": 5,
+    "opening_minute": 480,
+    "integrity": 320,
+    "repair_wood": 6,
+    "repair_parts": 1,
+    "repair_hp": 90,
+    "med_threshold": 60,
+    "med_heal": 35,
+    "med_interval": 140,
+    "food_reserve": 10,
+    "wood_reserve": 6,
+    "cell_power": 5,
+    "cell_delay": 18,
+    "cell_range": 4,
+    "names": {
+      "wood": "Holz",
+      "food": "Nahrung",
+      "stew": "Eintopf",
+      "scrap": "Schrott",
+      "steel": "Stahl",
+      "meds": "Verbände",
+      "parts": "Bauteile",
+      "cells": "Zellen",
+      "battery": "Batterien",
+      "charge": "Strom",
+      "fish": "Fisch"
+    },
+    "gates": [
+      [
+        37,
+        -10
+      ],
+      [
+        10,
+        -30
+      ],
+      [
+        37,
+        6
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        -7,
+        -30
+      ],
+      [
+        22,
+        30
+      ]
+    ],
+    "melee_mm": 1450,
+    "alert_mm": 5500,
+    "windup_ticks": 10,
+    "stagger_ticks": 4,
+    "gravity_mm": 25,
+    "shot_mm": 920,
+    "bolt_mm": 1280,
+    "pulse_mm": 1780,
+    "types": {
+      "walker": {
+        "name": "Streuner",
+        "hp": 3,
+        "speed": 41,
+        "damage": 8,
+        "delay": 35,
+        "radius": 328,
+        "height": 1640
+      },
+      "runner": {
+        "name": "Hetzer",
+        "hp": 2,
+        "speed": 87,
+        "damage": 6,
+        "delay": 23,
+        "radius": 290,
+        "height": 1490
+      },
+      "brute": {
+        "name": "Brecher",
+        "hp": 9,
+        "speed": 33,
+        "damage": 19,
+        "delay": 47,
+        "radius": 480,
+        "height": 2080
+      }
+    },
+    "waves": [
+      {
+        "day": 3,
+        "minute": 1200,
+        "interval": 69,
+        "counts": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "day": 5,
+        "minute": 1200,
+        "interval": 47,
+        "counts": [
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "day": 7,
+        "minute": 1200,
+        "interval": 23,
+        "counts": [
+          11,
+          5,
+          2
+        ]
+      },
+      {
+        "day": 9,
+        "minute": 1200,
+        "interval": 20,
+        "counts": [
+          13,
+          7,
+          3
+        ]
+      },
+      {
+        "day": 11,
+        "minute": 1200,
+        "interval": 18,
+        "counts": [
+          16,
+          8,
+          4
+        ]
+      },
+      {
+        "day": 13,
+        "minute": 1200,
+        "interval": 15,
+        "counts": [
+          18,
+          11,
+          5
+        ]
+      },
+      {
+        "day": 15,
+        "minute": 1200,
+        "interval": 13,
+        "counts": [
+          22,
+          12,
+          7
+        ]
+      }
+    ],
+    "deck_ranges": [
+      19,
+      26
+    ],
+    "deck_heights": [
+      3200,
+      5860
+    ],
+    "climb_ticks": 38,
+    "cover_height": {
+      "tent": 2550,
+      "smith": 2530,
+      "garden": 410,
+      "lumber": 2460,
+      "cabin": 3200,
+      "depot": 2450,
+      "tower": 0,
+      "kitchen": 2490,
+      "salvage": 1620,
+      "foundry": 3010,
+      "mill": 2660,
+      "clinic": 2500,
+      "arsenal": 2720,
+      "fishery": 1820,
+      "wind": 3100
+    },
+    "rest_ticks": 630,
+    "rest_start": 1260,
+    "rest_gap": 45,
+    "split_ticks": 84,
+    "search_ticks": 120,
+    "search_distance": 2450,
+    "caches": [
+      {
+        "kind": "truck",
+        "name": "Verlassener Geländewagen",
+        "point": [
+          0,
+          -17
+        ],
+        "loot": {
+          "battery": 2,
+          "steel": 4,
+          "scrap": 5
+        }
+      },
+      {
+        "kind": "van",
+        "name": "Alter Rettungswagen",
+        "point": [
+          24,
+          16
+        ],
+        "loot": {
+          "battery": 2,
+          "meds": 4,
+          "parts": 3
+        }
+      },
+      {
+        "kind": "car",
+        "name": "Rostiger Kombi",
+        "point": [
+          19,
+          -22
+        ],
+        "loot": {
+          "battery": 2,
+          "steel": 6,
+          "parts": 2
+        }
+      },
+      {
+        "kind": "crates",
+        "name": "Materialkisten",
+        "point": [
+          -6,
+          18
+        ],
+        "loot": {
+          "scrap": 8,
+          "steel": 3,
+          "battery": 1
+        }
+      }
+    ],
+    "bank_x": -9,
+    "pier_ticks": 142
+  }
+}
